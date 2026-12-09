@@ -4,7 +4,7 @@ ESP32-based embedded security vault featuring 4x4 keypad authentication, NVS Fla
 
 An embedded security vault firmware built on the **ESP32** featuring keypad PIN authentication, non-volatile Flash credential storage, motorized deadbolt locking, brute-force lockout protection, and real-time 3-axis accelerometer tamper detection.
 
-🔗 **[Live Interactive Wokwi Simulation](YOUR_WOKWI_LINK)**
+🔗 **[Live Interactive Wokwi Simulation](https://wokwi.com/projects/482924063140304897)**
 
 ---
 
